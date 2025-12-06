@@ -28,12 +28,13 @@ MY APPROACHES FOR IMPLEMENTATION:
 
 2) My approaches for Load the CSV data to DB:
 
-      1) create post api endpoint for get file from user 
+        1) create post api endpoint for get file from user 
                  validations: Null check , filelength check   and is uploaded file is a correct csv extensions  [extension validate]
 
                  call the service method inside this method
 
 		 1)  check files valid
+    
                  2) readalllines using readlinealllinesaync  so it will converted in to lines
  		 3) Sepration the comma wise and parts
         	 4) assign empty list
@@ -47,7 +48,7 @@ MY APPROACHES FOR IMPLEMENTATION:
                 10) using addrange(sales)  for bulk updating to db 
                 11) if anyone failed totally roll back or not failed commit
 
-3) For refreshing the csv
+4) For refreshing the csv
 
        		1) Create endpoint and same file upload process & validations
         	2) add a try catch block and 
