@@ -1,0 +1,6 @@
+@SalesDataWebAPI_HostAddress = http://localhost:5117
+
+GET {{SalesDataWebAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
